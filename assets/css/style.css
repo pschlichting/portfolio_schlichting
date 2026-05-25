@@ -1,0 +1,403 @@
+/* Grundlayout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+
+/* Header und Footer */
+.site-header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0 0 15px 0;
+}
+
+.site-header nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 0;
+}
+
+.site-footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+}
+
+.site-footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.site-footer a,
+nav a {
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover,
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Hauptinhalt */
+.content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.intro-box {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.intro-text {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Projektkarten */
+.project-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* Formulare */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.contact-form label {
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.contact-form button,
+.reroll-button,
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.contact-form button {
+    margin-top: 15px;
+}
+
+.form-message {
+    color: #b00020;
+}
+
+.success-message {
+    color: green;
+}
+
+.admin-actions {
+    margin-top: 15px;
+}
+
+.admin-actions a {
+    margin-right: 10px;
+}
+
+
+/* Downloadbereich */
+.download-list {
+    padding-left: 20px;
+}
+
+.download-list li {
+    margin-bottom: 10px;
+}
+
+
+/* Profilbild-Randomizer */
+.profile-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 260px;
+    flex-shrink: 0;
+}
+
+.profile-placeholder {
+    width: 250px;
+    height: 250px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    border: 1px solid #ccc;
+}
+
+.profile-random-wrapper {
+    position: relative;
+    width: 250px;
+}
+
+.profile-frame {
+    position: relative;
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    display: block;
+}
+
+
+/* Profilbild-Rarities */
+.profile-common {
+    border-color: #aaa;
+}
+
+.profile-rare {
+    border-color: #2f80ed;
+}
+
+.profile-epic {
+    border-color: #9b51e0;
+}
+
+.profile-legendary {
+    border: 3px solid gold;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+}
+
+
+/* Seitliche Tabs und Info-Panels */
+.profile-side-tab {
+    position: absolute;
+    left: -39px;
+    width: 40px;
+    height: 54px;
+    border: 1px solid #222;
+    border-right: none;
+    background: white;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.profile-side-tab:hover,
+.profile-side-tab.active {
+    background: #f4f4f4;
+}
+
+.profile-side-tab-chances {
+    top: 35px;
+}
+
+.profile-side-tab-stats {
+    top: 105px;
+    color: #c99a00;
+}
+
+.profile-info-panel {
+    position: absolute;
+    top: 0;
+    left: -315px;
+    z-index: 10;
+    width: 250px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    background: #f8f8f8;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.profile-info-panel h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.chance-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chance-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.chance-common {
+    color: #333;
+}
+
+.chance-rare {
+    color: #2f80ed;
+}
+
+.chance-epic {
+    color: #9b51e0;
+}
+
+.chance-legendary {
+    color: #c99a00;
+}
+
+.total-rolls {
+    margin: 0 0 10px 0;
+}
+
+.reset-stats-link {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+/* Rarity-Anzeige und Reroll-Button */
+.profile-controls {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.profile-rarity {
+    margin: 0;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.profile-rarity span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+.profile-rarity-common {
+    color: #333;
+    border-color: #aaa;
+}
+
+.profile-rarity-rare {
+    color: #2f80ed;
+    border-color: #2f80ed;
+}
+
+.profile-rarity-epic {
+    color: #9b51e0;
+    border-color: #9b51e0;
+}
+
+.profile-rarity-legendary {
+    color: #8a6500;
+    border-color: gold;
+    background: #fff4b8;
+}
+
+.legendary-banner {
+    background: gold;
+    color: black;
+    font-weight: bold;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border: 1px solid #b8860b;
+    text-align: center;
+}
+
+.reroll-button {
+    border: 1px solid #222;
+    background: #222;
+    color: white;
+}
+
+.reroll-button:hover:not(:disabled) {
+    background: #444;
+}
+
+.reroll-button:disabled {
+    background: #aaa;
+    border-color: #aaa;
+    color: #eee;
+    cursor: not-allowed;
+}
+
+
+/* Responsive Darstellung für kleinere Bildschirme */
+@media (max-width: 820px) {
+    .intro-box {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .intro-text {
+        width: 100%;
+    }
+
+    .profile-area {
+        align-self: center;
+        margin-bottom: 15px;
+    }
+
+    .profile-random-wrapper {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        width: 250px;
+    }
+
+   .profile-info-panel {
+        position: static;
+        width: 250px;
+        margin-top: 12px;
+        box-shadow: none;
+    }
+}

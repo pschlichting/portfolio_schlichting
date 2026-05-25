@@ -1,0 +1,28 @@
+# Private media files
+assets/img/*
+!assets/img/.gitkeep
+
+# Private downloads / documents
+assets/downloads/*
+!assets/downloads/.htaccess
+!assets/downloads/.gitkeep
+
+# Database import / setup files
+database.sql
+setup-admin.php
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Environment / secret files
+.env
